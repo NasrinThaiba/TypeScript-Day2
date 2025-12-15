@@ -1,0 +1,48 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f4;
+}
+
+div {
+  box-sizing: border-box;
+}
+
+.card {
+  width: 350px;
+  padding: 20px;
+  margin: 20px auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card h3,
+.card h2 {
+  margin-top: 0;
+  color: #333;
+}
+
+.card p {
+  font-size: 16px;
+  color: #444;
+}
+
+.highlight {
+  font-weight: bold;
+  color: #d9534f;
+}
+
+.shape-box {
+  border-left: 6px solid #007bff;
+}
+
+.animal-food {
+  border-left: 6px solid #28a745;
+}
+
+.animal-info {
+  border-left: 6px solid #ff9800;
+}
